@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سفارش‌های من | KUKIFY</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-[#17100b] font-['Vazirmatn'] text-[#fff5e7]">
+
+  <!-- Header -->
+  <header class="w-full border-b border-[#ffffff15]">
+    <div class="flex h-[68px] items-center justify-between px-6 md:px-12">
+
+      <a href="index.html" class="rounded-full border border-[#77614c] px-5 py-2 text-sm font-bold transition hover:bg-[#f5bd70] hover:text-[#17100b]">
+        فروشگاه
+      </a>
+
+      <a href="/" class="text-2xl font-black tracking-tight md:text-[28px]">
+        KUKIFY
+      </a>
+
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="relative flex min-h-[calc(100vh-68px)] w-full justify-center overflow-hidden px-5 py-16 md:px-12 md:py-[65px]">
+
+    <!-- Decoration -->
+    <div class="pointer-events-none absolute -left-40 -bottom-48 h-[430px] w-[430px] rounded-full border border-[#f5bd70]/10 bg-[#8b542b]/5"></div>
+
+    <div class="pointer-events-none absolute -right-40 -top-40 h-[300px] w-[300px] rounded-full border border-[#f5bd70]/10 bg-[#8b542b]/5"></div>
+
+    <!-- Content -->
+    <section class="relative flex w-full max-w-[1400px] flex-col items-end">
+
+      <div class="flex w-full flex-col items-end md:w-[52%]">
+
+        <!-- Label -->
+        <div class="mb-5 flex items-center gap-3">
+          <span class="h-[2px] w-8 bg-[#f5bd70]"></span>
+          <span class="text-sm font-semibold text-[#f5bd70]">
+            حساب کاربری
+          </span>
+        </div>
+
+        <!-- Title -->
+        <h1 class="mb-5 text-right text-4xl font-black leading-tight sm:text-5xl md:text-[62px]">
+          سفارش‌های من
+        </h1>
+
+        <!-- Description -->
+        <p class="mb-9 text-right text-sm leading-9 text-[#d1bda6] md:text-[17px]">
+          کد پیگیری و شماره‌ی موبایلی که موقع سفارش وارد کردی را بنویس تا مرحله‌ی سفارش را ببینی
+        </p>
+
+        <!-- Card -->
+        <div class="flex w-full flex-col rounded-[28px] border border-[#f5bd70]/20 bg-[#24170f]/90 p-6 shadow-2xl sm:p-8 md:p-9">
+
+          <h2 class="mb-4 text-2xl font-extrabold">
+            پیگیری سریع
+          </h2>
+
+          <p class="mb-6 text-sm leading-8 text-[#a99178] md:text-[15px]">
+            کد پیگیری بعد از ثبت سفارش نشان داده می‌شود؛ اگر نداری در دایرکت اینستاگرام بپرس.
+          </p>
+
+          <!-- Form -->
+          <form id="trackingForm" class="flex w-full flex-col gap-6">
+
+            <!-- Tracking Code -->
+            <div class="flex w-full flex-col items-end gap-3">
+              <label for="trackingCode" class="text-sm font-bold">
+                کد پیگیری
+              </label>
+
+              <input
+                id="trackingCode"
+                type="text"
+                placeholder="KKXXXXXX"
+                required
+                dir="ltr"
+                class="h-[63px] w-full rounded-2xl border border-[#a99178]/40 bg-transparent px-5 text-left text-[#f5bd70] outline-none transition placeholder:text-[#a99178] focus:border-[#f5bd70] focus:ring-2 focus:ring-[#f5bd70]/10"
+              >
+            </div>
+
+            <!-- Mobile -->
+            <div class="flex w-full flex-col items-end gap-3">
+              <label for="mobile" class="text-sm font-bold">
+                شماره‌ی موبایل
+              </label>
+
+              <input
+                id="mobile"
+                type="tel"
+                placeholder="09123456789"
+                required
+                maxlength="11"
+                pattern="09[0-9]{9}"
+                inputmode="numeric"
+                dir="ltr"
+                class="h-[63px] w-full rounded-2xl border border-[#f5bd70]/70 bg-transparent px-5 text-left text-[#f5bd70] outline-none transition placeholder:text-[#a99178] focus:border-[#f5bd70] focus:ring-2 focus:ring-[#f5bd70]/10"
+              >
+            </div>
+
+            <!-- Button -->
+            <button
+              type="submit"
+              class="flex h-[57px] w-full items-center justify-center rounded-full bg-[#f5bd70] text-base font-extrabold text-[#21150d] transition duration-300 hover:-translate-y-1 hover:bg-[#ffd18e] hover:shadow-lg hover:shadow-[#f5bd70]/10 active:translate-y-0"
+            >
+              پیگیری
+            </button>
+
+          </form>
+
+          <!-- Result -->
+          <div
+            id="result"
+            class="mt-5 hidden rounded-xl border border-[#f5bd70]/30 p-4 text-center text-sm text-[#f5bd70]"
+          ></div>
+
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+
+  <script src="assets/js/script.js"></script>
+  
+
+</body>
+</html>

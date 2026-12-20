@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'vazir';
+    src: url(../fonts/Vazir.woff);
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap');
+
+
+body,
+button,
+input {
+    font-family: 'vazir';
+
+}
+
+
+@import "tailwindcss";
+
+/* Marquee Animation */
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-marquee {
+    animation: marquee 10s linear infinite;
+}
+
+
+
+
+
+
+
+
+
+
+
+.cookie-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.cookie-spinner img {
+    transform-origin: center;
+}
+
+/* انیمیشن ورود کوکی */
+.cookie-spinner img.cookie-enter {
+    animation: cookieEpicEnter 1s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+@keyframes cookieEpicEnter {
+    0% {
+        opacity: 0;
+        transform: scale(0.35) rotate(-180deg);
+        filter: blur(12px);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.12) rotate(15deg);
+        filter: blur(0);
+    }
+
+    80% {
+        transform: scale(0.96) rotate(-5deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+        filter: blur(0);
+    }
+}
+
+/* خروج کوکی قبلی */
+.cookie-spinner img.cookie-exit {
+    animation: cookieExit 0.4s ease forwards;
+}
+
+@keyframes cookieExit {
+    from {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+        filter: blur(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0.6) rotate(90deg);
+        filter: blur(8px);
+    }
+}
+
+
+
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(50%);
+    }
+}
+
+.animate-marquee {
+    animation: marquee 35s linear infinite;
+    will-change: transform;
+}
+
+.animate-marquee:hover {
+    animation-play-state: paused;
+}
+
+@media (max-width: 640px) {
+    .animate-marquee {
+        animation-duration: 25s;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-marquee {
+        animation: none;
+    }
+}

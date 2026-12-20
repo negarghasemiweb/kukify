@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KUKIFY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/output.css">
+</head>
+
+<body class="bg-[#21150e]">
+
+
+    <header class="fixed top-0 inset-x-0 z-50 w-full px-3 pt-4 md:px-8">
+        <div class="relative">
+
+            <div
+                class="relative mx-auto flex min-h-20 w-full max-w-7xl items-center justify-between gap-3 rounded-full border border-white/15 bg-[#21150e]/25 px-3 py-2 shadow-lg shadow-black/10 backdrop-blur-xl">
+
+                <!-- لوگو -->
+                <a href="index.html" class="group flex shrink-0 items-center gap-3 no-underline">
+
+                    <img src="assets/img/classic-cookie.webp" alt="Kukify Cookie"
+                        class="block h-10 w-10 shrink-0 rounded-full border-[3px] border-[#eac28a] object-cover shadow-[0_0_12px_#d69b4c] animate-spin [animation-duration:6s] group-hover:[animation-duration:0.7s] md:h-12 md:w-12">
+
+                    <span
+                        class="text-xl font-extrabold tracking-tight text-[#ffdfad] transition group-hover:animate-bounce md:text-3xl">
+                        KUKIFY
+                    </span>
+                </a>
+
+                <!-- منوی دسکتاپ -->
+                <nav class="hidden items-center gap-6 lg:flex">
+
+                    <a href="#menu"
+                        class="whitespace-nowrap text-[16px] font-bold text-[#f0dfc8] transition hover:text-[#f8c477]">
+                        منو
+                    </a>
+
+                    <a href="#inside"
+                        class="whitespace-nowrap text-[16px] font-bold text-[#f0dfc8] transition hover:text-[#f8c477]">
+                        داخل کوکی
+                    </a>
+
+                    <a href="#order"
+                        class="whitespace-nowrap text-[16px] font-bold text-[#f0dfc8] transition hover:text-[#f8c477]">
+                        نحوه‌ی سفارش
+                    </a>
+
+                    <a href="#packaging"
+                        class="whitespace-nowrap text-[16px] font-bold text-[#f0dfc8] transition hover:text-[#f8c477]">
+                        بسته‌بندی
+                    </a>
+
+                    <a href="#contact"
+                        class="whitespace-nowrap text-[16px] font-bold text-[#f0dfc8] transition hover:text-[#f8c477]">
+                        تماس
+                    </a>
+
+                </nav>
+
+                <!-- دکمه‌های دسکتاپ -->
+                <div class="hidden shrink-0 items-center gap-3 md:flex">
+
+                    <!-- انتخاب زبان -->
+                    <div class="relative">
+
+                        <button type="button" id="language-button"
+                            class="flex h-11 items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 text-sm font-bold text-[#ffdfad] transition hover:bg-white/15">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" />
+
+                            </svg>
+
+                            <span id="language-label">FA</span>
+                            <!-- فلش پایین -->
+                            <svg id="language-arrow-down" class="h-3.5 w-3.5 transition-transform duration-300"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                                <path d="m6 9 6 6 6-6" />
+
+                            </svg>
+
+
+                            <!-- فلش بالا -->
+                            <svg id="language-arrow-up" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3.5 hidden">
+
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 15.75 7.5-7.5 7.5 7.5" />
+                            </svg>
+
+
+                        </button>
+
+                        <div id="language-menu"
+                            class="absolute right-0 top-full z-[999] mt-2 hidden min-w-32 rounded-2xl border border-[#98713e]/50 bg-[#21150e]/95 p-1 shadow-xl backdrop-blur-xl">
+
+                            <button type="button" data-language="fa"
+                                class="block w-full rounded-xl px-4 py-3 text-right text-sm font-bold text-[#f5dfbe] hover:bg-white/10">
+                                فارسی
+                            </button>
+
+                            <button type="button" data-language="en"
+                                class="block w-full rounded-xl px-4 py-3 text-right text-sm font-bold text-[#f5dfbe] hover:bg-white/10">
+                                English
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- پیگیری سفارش -->
+                    <a href="about.html"
+                        class="flex h-11 items-center gap-2 rounded-full border border-[#eac28a]/40 bg-[#eac28a]/15 px-4 text-[15px] font-bold text-[#ffdfad] transition hover:bg-[#eac28a]/25">
+
+                        <span>پیگیری سفارش</span>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+
+                        </svg>
+                    </a>
+
+                    <!-- سبد خرید -->
+                    <a href="#cart"
+                        class="flex items-center gap-2 rounded-full bg-[#ffdfad] py-1.5 pr-2 pl-4 text-[#21150e] transition hover:bg-[#f5d09a]">
+
+                        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-[#21150e]">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffdfad" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <path d="M5 8h14l-1 13H6L5 8Z" />
+                                <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+
+                            </svg>
+
+                        </span>
+
+                        <span class="px-1 text-[16px] font-extrabold">
+                            سبد
+                        </span>
+
+                    </a>
+
+                </div>
+
+                <!-- موبایل -->
+                <div class="flex shrink-0 items-center gap-2 md:hidden">
+
+                    <!-- انتخاب زبان موبایل -->
+                    <div class="relative">
+
+                        <button type="button" id="language-button-mobile"
+                            class="flex h-11 items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 text-sm font-bold text-[#ffdfad] transition hover:bg-white/20">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M2 12h20M12 2a15 15 0 0 1 0 20" />
+
+                            </svg>
+
+                            <span id="language-label-mobile">FA</span>
+
+                            <!-- فلش پایین -->
+                            <svg id="language-arrow-mobile-down" class="h-3.5 w-3.5 transition-transform duration-300"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                                <path d="m6 9 6 6 6-6" />
+
+                            </svg>
+
+                            <!-- فلش بالا -->
+                            <svg id="language-arrow-mobile-up" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3 hidden">
+
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 15.75 7.5-7.5 7.5 7.5" />
+                            </svg>
+
+                        </button>
+
+
+                        </button>
+
+                        <div id="language-menu-mobile"
+                            class="absolute right-0 top-full z-[999] mt-3 hidden w-36 rounded-xl border border-white/10 bg-[#25201c] p-2 shadow-xl">
+
+                            <button type="button" data-language="fa"
+                                class="block w-full rounded-lg px-3 py-3 text-right text-sm font-bold text-white transition hover:bg-white/10">
+                                فارسی
+                            </button>
+
+                            <button type="button" data-language="en"
+                                class="block w-full rounded-lg px-3 py-3 text-right text-sm font-bold text-white transition hover:bg-white/10">
+                                English
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- پیگیری سفارش -->
+                    <a href="about.html" aria-label="پیگیری سفارش"
+                        class="flex h-11 w-11 items-center justify-center rounded-full bg-[#eac28a] text-[#21150e]">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+
+                        </svg>
+
+                    </a>
+
+                    <!-- باز کردن منو -->
+                    <button type="button" id="menu-open" aria-label="باز کردن منو" aria-expanded="false"
+                        class="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/10 text-[#ffdfad]">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+
+                            <path d="M4 6h16M4 12h16M4 18h16" />
+
+                        </svg>
+
+                    </button>
+
+                    <!-- بستن منو -->
+                    <button type="button" id="menu-close" aria-label="بستن منو" aria-expanded="true"
+                        class="hidden h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/10 text-[#ffdfad]">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+
+                            <path d="m18 6-12 12M6 6l12 12" />
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <!-- نوار پیشرفت اسکرول -->
+                <div id="progress-container" class="absolute left-0 right-0 -bottom-2 h-1 overflow-hidden rounded-full">
+
+                    <div id="progress" class="h-full w-0 rounded-full bg-[#d6a467]">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- منوی موبایل -->
+            <nav id="mobile-menu"
+                class="absolute right-3 top-24 hidden w-[calc(100%-24px)] rounded-3xl border border-white/15 bg-[#21150e]/85 px-5 py-5 shadow-2xl backdrop-blur-xl md:hidden">
+
+                <h2 class="mb-3 text-xl font-extrabold text-[#f5dfbe]">
+                    منو
+                </h2>
+
+                <div class="flex flex-col">
+
+                    <a href="#menu" class="border-b border-white/10 py-4 font-bold text-[#f7e5ce] hover:bg-black">
+                        منو
+                    </a>
+
+                    <a href="#inside" class="border-b border-white/10 py-4 font-bold text-[#f7e5ce] hover:bg-black">
+                        داخل کوکی
+                    </a>
+
+                    <a href="#order" class="border-b border-white/10 py-4 font-bold text-[#f7e5ce] hover:bg-black">
+                        نحوه‌ی سفارش
+                    </a>
+
+                    <a href="#packaging" class="border-b border-white/10 py-4 font-bold text-[#f7e5ce] hover:bg-black">
+                        بسته‌بندی
+                    </a>
+
+                    <a href="#contact" class="border-b border-white/10 py-4 font-bold text-[#f7e5ce] hover:bg-black">
+                        تماس
+                    </a>
+
+                    <a href="about.html"
+                        class="mt-4 rounded-full bg-[#eac28a] px-4 py-3 text-center font-extrabold text-[#21150e]">
+                        پیگیری سفارش
+                    </a>
+
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+
+
+    <main>
+
+        <section id="cookieSection" class="relative isolate min-h-[800px] w-full overflow-hidden
+    bg-cover bg-center bg-no-repeat
+    bg-[url('../img/classic-plate.webp')]">
+
+            <!-- نوشته بزرگ KUKIFY در پس‌زمینه -->
+            <div class="pointer-events-none absolute inset-0 z-0 flex
+        items-center justify-center select-none overflow-hidden">
+
+                <span class="whitespace-nowrap font-['Archivo_Black']
+            text-[clamp(5rem,15vw,15rem)]
+            font-normal text-transparent
+            [-webkit-text-stroke:1.5px_rgba(255,255,255,0.35)]">
+                    KUKIFY
+                </span>
+
+            </div>
+
+            <!-- لایه تاریک روی بک‌گراند -->
+            <div class="pointer-events-none absolute inset-0 z-10
+        bg-[radial-gradient(ellipse_at_center,transparent_10%,rgba(0,0,0,0.65)_65%)]">
+            </div>
+
+            <!-- محتوای اصلی -->
+            <div dir="rtl" class="relative z-20 mx-auto flex min-h-screen w-full
+        max-w-[1800px] flex-col items-center justify-center
+        gap-4 px-5 pt-28 pb-8
+        sm:px-8
+        md:flex-row md:gap-8 md:px-10 md:pt-32 md:pb-12
+        lg:gap-12 lg:px-16
+        2xl:px-20">
+
+                <!-- ستون متن -->
+                <div class="contents md:flex md:w-1/2 md:flex-col
+            md:items-end md:justify-center md:gap-10">
+
+                    <!-- عنوان اصلی -->
+                    <div class="order-1 w-full text-right md:order-none">
+
+                        <span class="text-sm font-medium tracking-wide
+                    text-[#f5d29a] sm:text-base lg:text-lg">
+                            کوکی نیویورکی، پخت سفارشی
+                        </span>
+
+                        <h1 class="mt-4 text-[clamp(2.5rem,5.5vw,6rem)]
+                    font-bold leading-tight text-[#fff1d8]">
+                            ده کوکی
+                        </h1>
+
+                        <h2 id="heroSubtitle" class="text-[clamp(2.5rem,5.5vw,6rem)]
+                    font-bold leading-tight text-[#f6d29c] transition-colors duration-500">
+                            ده دنیای جدا
+                        </h2>
+
+                    </div>
+
+                    <!-- اطلاعات محصول -->
+                    <div class="order-3 mt-2 w-full text-right
+                md:order-none md:mt-0">
+
+                        <!-- نام و شماره محصول -->
+                        <div class="flex flex-row items-center justify-start
+                    gap-3 text-sm text-[#e9d8bd] sm:text-base">
+
+                            <span id="cookieEnglish">Classic NY</span>
+
+                            <span id="cookieNumber" class="text-[#f7c879]">
+                                ۰۱ / ۱۰
+                            </span>
+
+                        </div>
+
+                        <!-- عنوان کوکی -->
+                        <h2 id="cookieTitle" class="mt-4 text-3xl font-bold
+                    text-[#ffdfaa] sm:text-4xl lg:text-5xl">
+                            نیویورکی کلاسیک
+                        </h2>
+
+                        <!-- توضیحات -->
+                        <p id="cookieDescription" class="mt-4 text-sm leading-8
+                    text-[#e9d8bd] sm:text-base lg:text-lg">
+                            لایه‌ی ترد، مغز نرم و تکه‌های درشت شکلات تلخ
+                        </p>
+
+                        <!-- دکمه و قیمت -->
+                        <div class="mt-7 flex w-full items-center
+                    justify-start gap-6 sm:gap-5 lg:mt-10">
+
+                            <button class="w-auto shrink-0 rounded-full
+                        bg-[#f7c879] px-5 py-3
+                        text-xs font-bold text-[#28180d]
+                        transition duration-300
+                        hover:bg-[#ffe0a6]
+                        sm:px-7 sm:py-3.5 sm:text-sm
+                        lg:text-base cursor-pointer">
+
+                                افزودن به جعبه
+
+                            </button>
+
+                            <!-- قیمت -->
+                            <div class="flex shrink-0 flex-col
+                        items-end gap-1 text-[#fff0d6]">
+
+                                <span id="cookiePrice" class="text-lg font-bold
+                            sm:text-xl lg:text-3xl">
+                                    ۲۱۰,۰۰۰
+                                </span>
+
+                                <span class="text-xs text-[#cbb69b]
+                            sm:text-sm">
+                                    تومان هر عدد
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- تصویر کوکی -->
+                <div class="order-2 flex w-full flex-col
+            items-center justify-center
+            md:order-none md:w-1/2">
+                    <div class="cookie-spinner">
+                        <img id="cookieImage" src="assets/img/classic-cookie.webp" alt="کوکی نیویورکی کلاسیک"
+                            onclick="nextCookie()" class="h-[clamp(280px,45vh,500px)]
+        w-full max-w-[550px]
+        object-contain cursor-pointer
+        md:h-[clamp(350px,60vh,650px)]
+        md:max-w-[650px]">
+                    </div>
+
+
+
+                    <!-- دکمه رفتن به کوکی بعدی -->
+                    <button onclick="nextCookie()" class="mt-2 rounded-full bg-black/50
+                px-6 py-3 text-sm font-bold
+                text-[#f7dfb9] backdrop-blur-sm
+                transition hover:bg-black/70 cursor-pointer">
+
+                        روی کوکی بزن
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <nav dir="ltr" class="w-full overflow-hidden py-4 relative mt-8 z-20 ">
+
+                <div class="mx-auto w-full max-w-[1800px] px-5 sm:px-8 lg:px-10">
+
+                    <nav id="cookieTabs" dir="rtl" class="flex items-center gap-2.5 overflow-x-auto whitespace-nowrap
+            [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                        <button type="button" data-cookie="0"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300 ">
+                            <img src="assets/img/classic-cookie.webp" class="h-9 w-9 rounded-full object-cover" alt="">
+                            <span>نیویورکی کلاسیک</span>
+                        </button>
+
+
+                        <button type="button" data-cookie="1"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300">
+                            <img src="assets/img/darkchoc-cookie.webp" class="h-9 w-9 rounded-full object-cover" alt="">
+                            <span>دبل چاکلت</span>
+                        </button>
+
+                        <button type="button" data-cookie="2"
+                            class="cookie-tab cursor-pointer cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300">
+                            <img src="assets/img/blackberry-cookie.webp" class="h-9 w-9 rounded-full object-cover"
+                                alt="">
+                            <span>تمشک</span>
+                        </button>
+
+
+                        <button type="button" data-cookie="3"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300 ">
+                            <img src="assets/img/pistachio-cookie.webp" class="h-9 w-9 rounded-full object-cover"
+                                alt="">
+                            <span>پسته‌ای</span>
+                        </button>
+
+
+                        <button type="button" data-cookie="4"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300 ">
+                            <img src="assets/img/lotus-cookie.webp" class="h-9 w-9 rounded-full object-cover" alt="">
+                            <span>لوتوس</span>
+                        </button>
+
+                        <button type="button" data-cookie="5"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300 ">
+                            <img src="assets/img/nutella-cookie.webp" class="h-9 w-9 rounded-full object-cover" alt="">
+                            <span>نوتلا</span>
+                        </button>
+                        <button type="button" data-cookie="6"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300 ">
+                            <img src="assets/img/raspberry-cookie.webp" class="h-9 w-9 rounded-full object-cover"
+                                alt="">
+                            <span>رز بری</span>
+                        </button>
+                        <button type="button" data-cookie="7"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300">
+                            <img src="assets/img/tiramisu-cookie.webp" class="h-9 w-9 rounded-full object-cover" alt="">
+                            <span>دبل چاکلت تیرامیسو</span>
+                        </button>
+                        <button type="button" data-cookie="8"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300 ">
+                            <img src="assets/img/nutpista-cookie.webp" class="h-9 w-9 rounded-full object-cover" alt="">
+                            <span>نیویورکی نوتلا و پسته</span>
+                        </button>
+
+                        <button type="button" data-cookie="9"
+                            class="cookie-tab cursor-pointer flex shrink-0 items-center gap-2 rounded-full border border-white/15 bg-transparent px-4 py-2 text-sm font-bold text-[#f5e9d8] transition-all duration-300 ">
+                            <img src="assets/img/marshmallow-cookie.webp" class="h-9 w-9 rounded-full object-cover"
+                                alt="">
+                            <span>مارشمالو</span>
+                        </button>
+                    </nav>
+
+                </div>
+
+            </nav>
+        </section>
+
+
+
+
+        <section dir="rtl" class="relative w-full overflow-hidden py-4 sm:py-5">
+
+            <div class="w-full bg-[#ffdfad] py-2.5 sm:py-3 lg:py-3.5">
+
+                <div class="mx-auto w-full max-w-[1600px] overflow-hidden">
+
+                    <div class="flex w-max animate-marquee">
+
+                        <!-- Group 1 -->
+                        <div class="flex shrink-0 items-center gap-5 sm:gap-7 lg:gap-9 pl-5 sm:pl-7 lg:pl-9">
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">شکلات
+                                    تلخ</span>
+                                <img src="assets/img/classic-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">کرم
+                                    پسته</span>
+                                <img src="assets/img/lotus-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">تمشک
+                                    سیاه</span>
+                                <img src="assets/img/nutella-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">کارامل</span>
+                                <img src="assets/img/pistachio-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">لوتوس</span>
+                                <img src="assets/img/blackberry-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">پخت
+                                    سفارشی</span>
+                                <img src="assets/img/nutella-p3.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">تحویل
+                                    در تهران و کرج</span>
+                                <img src="assets/img/pistachio-p7.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">کره‌ی
+                                    تازه</span>
+                                <img src="assets/img/blackberry-p1.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                        </div>
+
+                        <!-- Group 2: duplicate -->
+                        <div class="flex shrink-0 items-center gap-5 sm:gap-7 lg:gap-9 pl-5 sm:pl-7 lg:pl-9"
+                            aria-hidden="true">
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">شکلات
+                                    تلخ</span>
+                                <img src="assets/img/classic-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">کرم
+                                    پسته</span>
+                                <img src="assets/img/lotus-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">تمشک
+                                    سیاه</span>
+                                <img src="assets/img/nutella-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">کارامل</span>
+                                <img src="assets/img/pistachio-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">لوتوس</span>
+                                <img src="assets/img/blackberry-p0.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">پخت
+                                    سفارشی</span>
+                                <img src="assets/img/nutella-p3.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">تحویل
+                                    در تهران و کرج</span>
+                                <img src="assets/img/pistachio-p7.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-2">
+                                <span
+                                    class="whitespace-nowrap text-sm sm:text-base lg:text-xl font-bold text-[#342317]">کره‌ی
+                                    تازه</span>
+                                <img src="assets/img/blackberry-p1.webp"
+                                    class="w-7 h-7 sm:w-9 sm:h-9 lg:w-10 lg:h-10 object-contain" alt="">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <section dir="rtl" class="mx-auto w-full max-w-[1600px] h-auto
+    px-5 py-8
+    sm:px-8 sm:py-10
+    lg:px-12 lg:py-14
+    2xl:px-16">
+
+            <div class="flex w-full flex-col
+        gap-8
+        md:flex-row md:items-center md:gap-8
+        lg:gap-12">
+
+                <!-- ستون عنوان و توضیحات -->
+                <div class="flex w-full min-w-0 flex-col
+            gap-3
+            md:w-[40%] md:gap-5">
+
+                    <span class="text-[#c69d65] font-bold text-sm">
+                        ـــــ منو
+                    </span>
+
+                    <h2 class="font-bold text-4xl text-amber-100
+                sm:text-5xl md:text-6xl lg:text-7xl">
+                        کـــوکی‌ها
+                    </h2>
+
+                    <p class="max-w-xl text-[#e2ab64]
+                text-sm leading-8
+                sm:text-base">
+                        قیمت‌ها برای هر عدد است؛ سفارش در جعبه‌ی ۴، ۸ و ۱۲ تایی ثبت
+                        می‌شود و طعم‌های هر جعبه را هر طور بخواهی می‌چینی
+                    </p>
+
+                </div>
+
+
+                <!-- ستون اطلاعات و فیلترها -->
+                <div class="flex w-full min-w-0 flex-col
+            gap-5
+            md:w-[60%]">
+
+                    <!-- کارت‌های اطلاعات -->
+                    <div class="grid w-full grid-cols-2 gap-3
+                sm:grid-cols-3 sm:gap-4">
+
+                        <!-- طعم آماده -->
+                        <div class="min-w-0 rounded-2xl
+                    border border-[#d3ab73]/40
+                    bg-[#342317] px-4 py-3
+                    flex flex-col gap-2">
+
+                            <h5 class="text-xs md:text-sm
+                        text-[#806849] font-bold">
+                                طعم آماده
+                            </h5>
+
+                            <span class="text-2xl text-[#d49235] font-bold">
+                                ۱۰
+                            </span>
+
+                        </div>
+
+                        <!-- جعبه‌ها -->
+                        <div class="min-w-0 rounded-2xl
+                    border border-[#d3ab73]/40
+                    bg-[#342317] px-4 py-3
+                    flex flex-col gap-2">
+
+                            <h5 class="text-xs md:text-sm
+                        text-[#806849] font-bold">
+                                جعبه‌ها
+                            </h5>
+
+                            <span class="text-base sm:text-lg md:text-xl
+                        text-[#d49235] font-bold whitespace-nowrap">
+                                ۴، ۸، ۱۲ تایی
+                            </span>
+
+                        </div>
+
+                        <!-- وزن -->
+                        <div class="col-span-2 sm:col-span-1
+                    min-w-0 rounded-2xl
+                    border border-[#d3ab73]/40
+                    bg-[#342317] px-4 py-3
+                    flex flex-col gap-2">
+
+                            <h5 class="text-xs md:text-sm
+                        text-[#806849] font-bold">
+                                وزن با گارنیش
+                            </h5>
+
+                            <span class="text-sm sm:text-base
+                        text-[#d49235] font-bold whitespace-nowrap">
+                                ۱۰۰ تا ۱۲۰ گرم
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- فیلترها -->
+                    <div id="filters" class="flex w-full flex-wrap items-center gap-2 sm:gap-3">
+
+                        <button data-filter="all"
+                            class="filter-btn rounded-full border border-[#d3ab73]/40 px-4 py-3 sm:px-5 text-[#e8d2b2] text-xs sm:text-sm font-bold  transition whitespace-nowrap">
+                            همه
+                        </button>
+
+                        <button data-filter="no-garnish"
+                            class="filter-btn rounded-full border border-[#d3ab73]/40 px-4 py-3 sm:px-5 text-[#e8d2b2] text-xs sm:text-sm font-bold  transition whitespace-nowrap">
+                            بدون گارنیش
+                        </button>
+
+                        <button data-filter="kermi"
+                            class="filter-btn rounded-full border border-[#d3ab73]/40 px-4 py-3 sm:px-5 text-[#e8d2b2] text-xs sm:text-sm font-bold  transition whitespace-nowrap">
+                            گارنیش کرمی
+                        </button>
+
+                        <button data-filter="fruit"
+                            class="filter-btn rounded-full border border-[#d3ab73]/40 px-4 py-3 sm:px-5 text-[#e8d2b2] text-xs sm:text-sm font-bold  transition whitespace-nowrap">
+                            گارنیش میوه
+                        </button>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--کارتها-->
+        <section id="product" dir="rtl"
+            class="mx-auto w-full max-w-[1600px] px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12 2xl:px-12">
+
+            <div id="product-container" class="grid w-full grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3 2xl:gap-6">
+
+                <!-- Products generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+
+
+
+        <!--اسکرولللللل-->
+
+
+        <section id="classic-section" class="relative h-[300vh] bg-[#160d08]">
+
+            <div id="classic-scene" class="sticky top-0 h-svh min-h-[650px] w-full overflow-hidden
+    bg-[radial-gradient(ellipse_at_center,#624027_0%,#2b1a10_48%,#160d08_85%)]">
+
+                <!-- Background particles -->
+                <div
+                    class="absolute inset-0 pointer-events-none opacity-20bg-[radial-gradient(circle_at_20%_20%,#b77a3b_1px,transparent_2px),radial-gradient(circle_at_80%_70%,#b77a3b_1px,transparent_2px)] bg-[length:110px_130px]">
+                </div>
+
+                <!-- Heading -->
+                <div id="classic-heading" class="absolute top-[12%] right-[5%] md:right-[8%] z-30 text-right">
+
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-10 h-[3px] bg-[#e8b873]"></span>
+                        <p class="text-[#e8b873] font-bold text-sm md:text-xl">
+                            داخل یک کوکی
+                        </p>
+                    </div>
+
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-black leading-[1.5] text-[#fff0d9]">
+                        یک نیویورکی،
+                        <br>
+                        تکه‌تکه
+                    </h1>
+                </div>
+
+                <!-- Whole Cookie -->
+                <img id="classic-whole" src="assets/img/classic-cookie.webp" alt="Classic Cookie" class="absolute left-1/2 top-[46%] w-[68vw]
+      max-w-[470px] z-20 object-contain
+      drop-shadow-[0_20px_40px_#0009]">
+
+                <!-- Cookie Shards -->
+                <div id="cookie-shards" class="absolute inset-0 pointer-events-none">
+
+                    <img src="assets/img/classic-cookie.webp" class="cookie-shard absolute left-1/2 top-[46%]
+        w-[68vw] max-w-[470px] object-contain
+        [clip-path:polygon(0_0,55%_0,48%_45%,0_55%)]" alt="">
+
+                    <img src="assets/img/classic-cookie.webp" class="cookie-shard absolute left-1/2 top-[46%]
+        w-[68vw] max-w-[470px] object-contain
+        [clip-path:polygon(55%_0,100%_0,100%_55%,48%_45%)]" alt="">
+
+                    <img src="assets/img/classic-cookie.webp" class="cookie-shard absolute left-1/2 top-[46%]
+        w-[68vw] max-w-[470px] object-contain
+        [clip-path:polygon(0_55%,48%_45%,50%_100%,0_100%)]" alt="">
+
+                    <img src="assets/img/classic-cookie.webp" class="cookie-shard absolute left-1/2 top-[46%]
+        w-[68vw] max-w-[470px] object-contain
+        [clip-path:polygon(48%_45%,100%_55%,100%_100%,50%_100%)]" alt="">
+
+                </div>
+
+                <!-- Flying Chocolate Pieces -->
+
+
+                <div id="chocolate-pieces" class="absolute inset-0 pointer-events-none z-30">
+
+                    <img src="assets/img/darkchoc-p2.webp"
+                        class="chocolate-piece absolute left-1/2 top-1/2 w-14 md:w-20" alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp"
+                        class="chocolate-piece absolute left-1/2 top-1/2 w-10 md:w-16" alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp"
+                        class="chocolate-piece absolute left-1/2 top-1/2 w-12 md:w-18" alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp" class="chocolate-piece absolute left-1/2 top-1/2 w-9 md:w-14"
+                        alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp"
+                        class="chocolate-piece absolute left-1/2 top-1/2 w-14 md:w-20" alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp"
+                        class="chocolate-piece absolute left-1/2 top-1/2 w-10 md:w-16" alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp" class="chocolate-piece absolute left-1/2 top-1/2 w-8 md:w-12"
+                        alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp"
+                        class="chocolate-piece absolute left-1/2 top-1/2 w-12 md:w-16" alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp" class="chocolate-piece absolute left-1/2 top-1/2 w-9 md:w-14"
+                        alt="">
+
+                    <img src="assets/img/darkchoc-p2.webp"
+                        class="chocolate-piece absolute left-1/2 top-1/2 w-11 md:w-16" alt="">
+
+                </div>
+
+
+            </div>
+
+            <!-- Product Details -->
+            <div id="classic-details" class="absolute inset-0 z-30 pointer-events-none">
+
+                <!-- Weight -->
+                <div class="detail-item absolute
+        left-[4%] top-[23%] w-[42%] md:left-[8%] md:top-[25%] md:w-64
+        text-right md:text-center">
+
+                    <span class="block w-10 h-[3px] bg-[#e8b873] mb-4"></span>
+
+                    <h3 class="text-2xl md:text-4xl font-black text-[#f3c47f]">
+                        ۱۰۰ تا ۱۲۰ گرم
+                    </h3>
+
+                    <p class="text-white/60 text-xs md:text-base mt-3 leading-7">
+                        وزن هر کوکی با گارنیش
+                    </p>
+                </div>
+
+                <!-- Freshness -->
+                <div class="detail-item absolute
+        right-[4%] top-[60%] w-[43%] md:right-[8%] md:top-[42%] md:w-64
+        text-right">
+
+                    <span class="block w-10 h-[3px] bg-[#e8b873] mb-4"></span>
+
+                    <h3 class="text-2xl md:text-4xl font-black text-[#f3c47f]">
+                        بعد از سفارش
+                    </h3>
+
+                    <p class="text-white/60 text-xs md:text-base mt-3 leading-7">
+                        هر سفارش جدا و تازه پخته می‌شود
+                    </p>
+                </div>
+
+                <!-- Packaging -->
+                <div class="detail-item absolute
+        left-[4%] top-[72%] w-[43%] md:left-[8%] md:top-[65%] md:w-64
+        text-right">
+
+                    <span class="block w-10 h-[3px] bg-[#e8b873] mb-4"></span>
+
+                    <h3 class="text-2xl md:text-4xl font-black text-[#f3c47f]">
+                        ۴، ۸، ۱۲ تایی
+                    </h3>
+
+                    <p class="text-white/60 text-xs md:text-base mt-3 leading-7">
+                        در جعبه‌ی مقوایی، با یا بدون روبان
+                    </p>
+                </div>
+
+                <!-- Storage -->
+                <div class="detail-item absolute
+        right-[4%] top-[76%] w-[43%] md:right-[8%] md:top-[65%] md:w-64
+        text-right">
+
+                    <span class="block w-10 h-[3px] bg-[#e8b873] mb-4"></span>
+
+                    <h3 class="text-2xl md:text-4xl font-black text-[#f3c47f]">
+                        بیرون یخچال
+                    </h3>
+
+                    <p class="text-white/60 text-xs md:text-base mt-3 leading-7">
+                        در ظرف دربسته، جای خشک و خنک
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Scroll hint -->
+            <div id="classic-hint" class="absolute bottom-5 left-1/2 -translate-x-1/2
+      text-[#e8b873]/70 text-[10px] tracking-[4px]">
+                SCROLL TO EXPLORE
+            </div>
+
+            </div>
+        </section>
+
+
+        <section dir="rtl" class="w-full py-12 md:py-16 text-[#f7eee2]">
+            <div class="mx-auto flex w-full max-w-[1800px] flex-col gap-12 px-3 sm:px-4 md:flex-row md:gap-12 md:px-7">
+
+                <!-- نحوه سفارش -->
+                <div class="min-w-0 flex-1">
+                    <div
+                        class="mb-6 flex items-center gap-3 text-[15px] font-bold text-[#dcb77f] md:mb-[26px] md:text-base">
+                        <span>نحوه‌ی سفارش</span>
+                        <span class="h-0.5 w-8 bg-[#dcb77f]"></span>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3 md:gap-3.5">
+
+                        <!-- تعداد کوکی -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[160px] md:w-[calc(50%_-_7px)] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="8" cy="8" r="3" />
+                                    <circle cx="16" cy="8" r="3" />
+                                    <circle cx="8" cy="16" r="3" />
+                                    <circle cx="16" cy="16" r="3" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3
+                                    class="mb-1 text-[15px] font-medium leading-[1.6] text-[#e9bd7a] md:text-[clamp(17px,1.8vw,29px)]">
+                                    ۴، ۸ و ۱۲ تایی</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">سفارش در
+                                    جعبه ثبت می‌شود؛ طعم‌های هر جعبه را هر طور خواستی بچین</p>
+                            </div>
+                        </article>
+
+                        <!-- یک روز قبل -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[160px] md:w-[calc(50%_-_7px)] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="5" width="18" height="16" rx="3" />
+                                    <path d="M16 3v4M8 3v4M3 11h18" />
+                                    <path d="M12 14v3" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3
+                                    class="mb-1 text-[15px] font-medium leading-[1.6] text-[#e9bd7a] md:text-[clamp(17px,1.8vw,29px)]">
+                                    یک روز قبل</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">برای سفارش
+                                    ۴ تا ۲۰ عدد</p>
+                            </div>
+                        </article>
+
+                        <!-- پنج روز قبل -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[160px] md:w-[calc(50%_-_7px)] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <ellipse cx="12" cy="12" rx="10" ry="6" />
+                                    <path d="M8 12h.01M12 10h.01M16 13h.01" />
+                                    <path d="M12 18v2" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3
+                                    class="mb-1 text-[15px] font-medium leading-[1.6] text-[#e9bd7a] md:text-[clamp(17px,1.8vw,29px)]">
+                                    ۵ روز قبل</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">برای سفارش
+                                    بیش از ۲۰ عدد</p>
+                            </div>
+                        </article>
+
+                        <!-- تهران و کرج -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[160px] md:w-[calc(50%_-_7px)] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                                    <circle cx="12" cy="10" r="2.5" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3
+                                    class="mb-1 text-[15px] font-medium leading-[1.6] text-[#e9bd7a] md:text-[clamp(17px,1.8vw,29px)]">
+                                    تهران و کرج</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">ارسال فقط
+                                    در این دو شهر انجام می‌شود</p>
+                            </div>
+                        </article>
+
+                        <!-- پس کرایه -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[160px] md:w-[calc(50%_-_7px)] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 7h12v11H2z" />
+                                    <path d="M14 11h4l4 4v3h-8z" />
+                                    <circle cx="6" cy="19" r="2" />
+                                    <circle cx="18" cy="19" r="2" />
+                                    <path d="M16 11v4h6" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3
+                                    class="mb-1 text-[15px] font-medium leading-[1.6] text-[#e9bd7a] md:text-[clamp(17px,1.8vw,29px)]">
+                                    پس کرایه</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">هزینه
+                                    ارسال به عهده مشتری است و هنگام تحویل به پیک پرداخت می‌شود</p>
+                            </div>
+                        </article>
+
+                        <!-- پشتیبانی -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[225px] md:items-start md:w-[calc(50%_-_7px)] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 13v-2a8 8 0 0 1 16 0v2" />
+                                    <path d="M4 13H3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2v-6H4Z" />
+                                    <path d="M20 13h1a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2v-6h1Z" />
+                                    <path d="M18 20c-1 2-3 2-5 2" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3
+                                    class="mb-1 text-[15px] font-medium leading-[1.6] text-[#e9bd7a] md:text-[clamp(17px,1.8vw,29px)]">
+                                    پشتیبانی</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">هر سوالی
+                                    درباره‌ی سفارش داشتی، در دایرکت اینستاگرام جواب می‌دهیم</p>
+                                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"
+                                    class="mt-2 inline-flex items-center gap-2 rounded-full bg-[#f3c477] px-[13px] py-[7px] text-[11px] font-bold text-[#21160e] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#ffdaa0] md:mt-[15px] md:gap-[9px] md:px-5 md:py-2.5 md:text-sm">
+                                    <svg class="h-4 w-4 md:h-5 md:w-5" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                                        <circle cx="12" cy="12" r="4" />
+                                        <path d="M17.5 6.5h.01" />
+                                    </svg>
+                                    دایرکت اینستاگرام
+                                </a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <!-- شرایط نگهداری -->
+                <div class="min-w-0 flex-1">
+                    <div
+                        class="mb-6 flex items-center gap-3 text-[15px] font-bold text-[#dcb77f] md:mb-[26px] md:text-base">
+                        <span>شرایط نگهداری</span>
+                        <span class="h-0.5 w-8 bg-[#dcb77f]"></span>
+                    </div>
+
+                    <div class="flex flex-col gap-3 md:gap-3.5">
+
+                        <!-- ظرف دربسته -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[118px] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="5" y="3" width="14" height="18" rx="2" />
+                                    <path d="M5 7h14" />
+                                    <circle cx="12" cy="13" r="3" />
+                                    <circle cx="12" cy="13" r="1" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3 class="mb-1 text-[15px] font-bold leading-[1.6] text-[#f4e9dc] md:text-lg">ظرف
+                                    دربسته</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">کوکی‌ها را
+                                    همیشه در ظرف دربسته نگه دارید</p>
+                            </div>
+                        </article>
+
+                        <!-- بیرون یخچال -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[118px] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="4" y="2" width="10" height="20" rx="2" />
+                                    <path d="M4 10h10M9 6v2M9 13v2" />
+                                    <circle cx="19" cy="8" r="3" />
+                                    <path d="M19 1v2M19 13v2M12 8h1" />
+                                    <path d="m16.5 5.5 5 5M21.5 5.5l-5 5" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3 class="mb-1 text-[15px] font-bold leading-[1.6] text-[#f4e9dc] md:text-lg">بیرون
+                                    یخچال</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">کوکی‌ها را
+                                    داخل یخچال نگذارید؛ دمای اتاق برایشان بهتر است</p>
+                            </div>
+                        </article>
+
+                        <!-- جای خشک و خنک -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-tranببslate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[118px] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a5 5 0 1 0 4 0Z" />
+                                    <path d="M12 11v7" />
+                                    <path d="M18 6h3M18 10h2" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3 class="mb-1 text-[15px] font-bold leading-[1.6] text-[#f4e9dc] md:text-lg">جای خشک و
+                                    خنک</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">دور از نور
+                                    مستقیم آفتاب و رطوبت</p>
+                            </div>
+                        </article>
+
+                        <!-- وزن کوکی -->
+                        <article
+                            class="group flex min-h-[148px] w-full items-center gap-3 rounded-[19px] border border-[rgba(221,188,143,0.19)] bg-gradient-to-br from-[rgba(103,70,43,0.24)] to-[rgba(38,27,21,0.94)] p-3 shadow-[inset_0_1px_2px_rgba(255,255,255,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#dcb77f] hover:shadow-[0_12px_30px_rgba(0,0,0,0.2)] md:min-h-[118px] md:gap-4 md:rounded-[25px] md:p-5">
+                            <div
+                                class="flex h-12 w-12 flex-none items-center justify-center rounded-[15px] bg-[rgba(192,145,83,0.055)] text-[#e7b968] transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110 md:h-[62px] md:w-[62px] md:rounded-[18px]">
+                                <svg class="h-7 w-7 md:h-9 md:w-9" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 8h18" />
+                                    <path d="M5 8v2M19 8v2" />
+                                    <path d="M12 8v8" />
+                                    <rect x="4" y="16" width="16" height="5" rx="1.5" />
+                                    <path d="M9 18.5h6" />
+                                </svg>
+                            </div>
+                            <div class="flex min-w-0 flex-1 flex-col items-start">
+                                <h3 class="mb-1 text-[15px] font-bold leading-[1.6] text-[#f4e9dc] md:text-lg">حدود ۱۰۰
+                                    تا ۱۲۰ گرم</h3>
+                                <p class="text-[11px] leading-[1.9] text-[#d0c3b4] md:text-sm md:leading-[2]">وزن هر
+                                    کوکی با گارنیش حدود ۱۰۰ تا ۱۲۰ گرم است</p>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+    </main>
+    <footer>
+
+
+        <div>
+            <div dir="rtl"
+                class="relative isolate mx-auto w-full md:max-w-[1400px] max-w-[420px] overflow-hidden rounded-[32px] border border-[#735438] bg-[#2b190f] px-5 py-10 text-[#fff5e9] sm:px-8 sm:py-14 md:flex md:min-h-[650px] md:items-center md:justify-center md:px-12 md:py-16">
+
+                <!-- Background -->
+                <div
+                    class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_75%_45%,#4b2d1b_0%,#2b190f_65%)]">
+                </div>
+
+                <!-- Decorative cookies -->
+                <div class="pointer-events-none absolute -top-12 left-[17%] h-28 w-28 rounded-full">
+                    <img src="assets/img/darkchoc-cookie.webp" alt="">
+                </div>
+                <div class="pointer-events-none absolute -bottom-16 left-[-35px] h-40 w-40 rounded-full">
+                    <img src="assets/img/pistachio-cookie.webp" alt="">
+                </div>
+
+                <div
+                    class="relative z-10 mx-auto flex w-full max-w-[1500px] flex-col items-center gap-10 md:gap-16 lg:flex-row lg:justify-between lg:gap-20">
+
+                    <!-- Main heading -->
+                    <div class="w-full text-right lg:flex-1 lg:text-right">
+
+                        <div class="mb-5 flex items-center justify-start gap-3 text-sm font-bold text-[#e8d6c3]">
+                            <span class="h-[2px] w-8 bg-[#f5bd70]"></span>
+                            سفارش
+                        </div>
+
+                        <h1 class="text-[clamp(42px,8vw,82px)] font-black leading-[1.55] tracking-tight">
+                            امروز سفارش
+                            <span class="block text-[#f5bd70]">بده، فردا</span>
+                            تحویل بگیر
+                        </h1>
+
+                        <p class="mt-5 max-w-[520px] text-sm font-medium leading-9 text-[#d3c2b3] sm:text-base">
+                            برای ۴ تا ۳۰ عدد کافی است یک روز قبل سفارش بدهی؛ ارسال در تهران و کرج
+                        </p>
+
+                    </div>
+
+                    <!-- Order section -->
+                    <div class="w-full max-w-[550px] shrink-0 lg:w-[44%]">
+
+                        <!-- Date cards -->
+                        <div
+                            class="flex items-center justify-between gap-2 rounded-[28px] border border-[#4b3020] bg-[#1d1009] p-3 shadow-xl sm:gap-4 sm:p-4">
+
+                            <!-- Today -->
+                            <div
+                                class="flex min-h-[112px] w-[105px] shrink-0 flex-col items-center justify-center rounded-[23px] border border-[#71563c] bg-[#382719] sm:min-h-[128px] sm:w-[130px]">
+                                <span class="text-[11px] font-bold text-[#c9b9a5] sm:text-sm">سفارش امروز</span>
+                                <strong class="my-1 text-4xl font-black text-[#fff5e9] sm:text-[43px]">۲۳</strong>
+                                <span class="text-[11px] text-[#d4c4b4] sm:text-sm">آذر، دوشنبه</span>
+                            </div>
+
+                            <!-- Line + cookie -->
+                            <div class="relative flex min-w-[35px] flex-1 items-center justify-center">
+                                <div class="w-full border-t-2 border-dashed border-[#aa8055]"></div>
+                                <div
+                                    class="absolute flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#e8bb72] to-[#a46b2e] text-2xl shadow-lg">
+                                    <img src="assets/img/classic-cookie.webp" alt="">
+                                </div>
+                            </div>
+
+                            <!-- Tomorrow -->
+                            <div
+                                class="flex min-h-[112px] w-[105px] shrink-0 flex-col items-center justify-center rounded-[23px] border border-[#b18b5c] bg-gradient-to-br from-[#725331] to-[#382719] sm:min-h-[128px] sm:w-[130px]">
+                                <span class="text-[11px] font-bold text-[#f5bd70] sm:text-sm">تحویل فردا</span>
+                                <strong class="my-1 text-4xl font-black text-[#f5bd70] sm:text-[43px]">۲۴</strong>
+                                <span class="text-[11px] text-[#d4c4b4] sm:text-sm">آذر، سه‌شنبه</span>
+                            </div>
+
+                        </div>
+
+                        <!-- Order button -->
+                        <a href="#"
+                            class="mt-5 flex min-h-[60px] w-full items-center justify-center rounded-full bg-[#f5bd70] px-5 py-4 text-base font-black text-[#301b0e] transition-all duration-300 hover:-translate-y-1 hover:bg-[#ffd18b] hover:shadow-lg">
+                            ثبت سفارش در سایت
+                        </a>
+
+                        <!-- Instagram support -->
+                        <a href="#"
+                            class="mt-3 flex w-fit items-center justify-center gap-2 rounded-full border border-[#826346] px-4 py-3 text-sm font-bold text-[#fff5e9] transition hover:bg-[#49301e] sm:text-base">
+                            <span>پشتیبانی در دایرکت اینستاگرام</span>
+                            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="18" cy="6" r="1" fill="currentColor" />
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div dir="ltr" class="bg-[#17100c] text-[#d3c0ab] px-5 md:px-8 py-10">
+
+            <!-- Logo -->
+            <div dir="ltr" class="text-center text-[22vw] md:text-[18vw] font-black
+    leading-none tracking-[-0.06em] mb-14
+    bg-gradient-to-b from-[#ffe0ad] via-[#e8ad60] to-[#a9652c]
+    bg-clip-text text-transparent">
+                KUKIFY
+            </div>
+
+            <!-- Footer Content -->
+            <div class="border-t border-[#39291f] pt-10
+    grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4
+    gap-10 lg:gap-6">
+
+                <!-- Shipping -->
+                <div class="flex flex-col items-center gap-5">
+                    <h3 class="text-white font-bold text-xl mb-1">ارسال</h3>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        فقط تهران و کرج
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        هزینه‌ی ارسال به عهده‌ی مشتری
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        تحویل از ساعت ۱۰ تا ۲۲
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+                </div>
+
+                <!-- Contact -->
+                <div class="flex flex-col items-center gap-5">
+                    <h3 class="text-white font-bold text-xl mb-1">ارتباط</h3>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        اینستاگرام @kukify
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        پشتیبانی: دایرکت اینستاگرام
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="flex flex-col items-center gap-5">
+                    <h3 class="text-white font-bold text-xl mb-1">دسترسی سریع</h3>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        منو
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        داخل کوکی
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        نحوه‌ی سفارش
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        بسته‌بندی
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+
+                    <a href="#"
+                        class="group relative w-fit text-base transition-colors duration-300 hover:text-[#eab46b]">
+                        پیگیری سفارش
+                        <span
+                            class="absolute -bottom-2 right-0 h-px w-0 bg-[#eab46b] transition-all duration-500 group-hover:w-full"></span>
+                    </a>
+                </div>
+
+                <!-- Instagram -->
+                <div class="flex flex-col items-center lg:items-start text-center lg:text-right">
+                    <p class="leading-8 text-base mb-6">
+                        کوکی نیویورکی با پخت سفارشی؛
+                        هر سفارش جدا و تازه پخته می‌شود
+                    </p>
+
+                    <a href="https://instagram.com/kukify" aria-label="Instagram" class="group flex items-center justify-center
+        w-[60px] h-[60px] rounded-[20px]
+        border border-[#49372b] text-[#e9d8c6]
+        transition-all duration-300 ease-out
+        hover:-translate-y-2 hover:text-[#ffcf8c]
+        hover:border-[#eab46b]
+        hover:shadow-[0_8px_25px_rgba(234,180,107,0.2)]">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2"
+                            class="w-7 h-7 transition-all duration-300 group-hover:scale-110 group-hover:stroke-[2.8]">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="18" cy="6" r="1" fill="currentColor" />
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+            <span dir="ltr" class="text-xl text-pink-500">dev by negar ghasemi</span>
+        </div>
+
+
+        
+
+
+    </footer>
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
